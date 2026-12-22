@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="204" viewBox="0 0 480 204" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">Hexonest: Two-person studio in Alsace. Light software, no tracking, hosted in France. Studio, TypeScript, Go. My company.</title>
+<style>.caret{animation:blink 1.1s steps(1) infinite}.live{animation:pulse 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x="1" y="1" width="478" height="202" rx="12" fill="#0b0a1e" stroke="#4a3fa0"/>
+<path d="M1 34H479" stroke="#2d2763"/>
+<text x="22" y="22" font-size="11.5" fill="#9a93c7">~/hexonest.fr</text>
+<text x="448" y="22" font-size="11.5" fill="#ece9ff" text-anchor="end">My company</text>
+<circle class="live" cx="458" cy="18" r="4" fill="#4ade80"/>
+<g transform="translate(22 50)"><rect width="34" height="34" rx="8" fill="#12539B"/><path transform="translate(7.5 4.2) scale(.0742)" fill="#fff" d="M0 80l60 26v132l68 43v63L0 265zM128 0l128 80v190l-59-28V108l-69-42zM85 155h107l-21 34H64z"/></g>
+<text x="68" y="74" font-size="19" fill="#ece9ff" font-weight="700">Hexonest</text>
+<rect class="caret" x="162.5" y="73" width="11" height="3" fill="#f72585"/>
+<text x="22" y="113" font-size="12.5" fill="#9a93c7">Two-person studio in Alsace.</text><text x="22" y="130" font-size="12.5" fill="#9a93c7">Light software, no tracking,</text><text x="22" y="147" font-size="12.5" fill="#9a93c7">hosted in France.</text>
+<circle cx="285" cy="78" r="4" fill="#3f8fe0"/><text x="294" y="82" font-size="11" fill="#ece9ff">TypeScript 69%</text><circle cx="285" cy="98" r="4" fill="#00add8"/><text x="294" y="102" font-size="11" fill="#ece9ff">Go 22%</text><circle cx="285" cy="118" r="4" fill="#89e051"/><text x="294" y="122" font-size="11" fill="#ece9ff">Shell 6%</text>
+<circle cx="430" cy="98" r="34" fill="none" stroke="#2d2763" stroke-width="10"/><g transform="rotate(-90 430 98)"><circle cx="430" cy="98" r="34" fill="none" stroke="#3f8fe0" stroke-width="10" stroke-dasharray="147.4 213.6" stroke-dashoffset="0"/><circle cx="430" cy="98" r="34" fill="none" stroke="#00add8" stroke-width="10" stroke-dasharray="47 213.6" stroke-dashoffset="-147.4"/><circle cx="430" cy="98" r="34" fill="none" stroke="#89e051" stroke-width="10" stroke-dasharray="12.8 213.6" stroke-dashoffset="-194.4"/></g><text x="430" y="103" font-size="14" fill="#ece9ff" font-weight="700" text-anchor="middle">69%</text>
+<rect x="22" y="166" width="57.7" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="50.9" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">Studio</text><rect x="86.7" y="166" width="84.2" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="128.8" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">TypeScript</text><rect x="177.9" y="166" width="31.2" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="193.5" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">Go</text>
+</svg>

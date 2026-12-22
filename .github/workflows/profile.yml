@@ -1,0 +1,36 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["profile.config.mjs", "scripts/**", "data/portrait.json"]
+
+permissions:
+  contents: write
+
+concurrency: profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate the cards and the README
+        env:
+          # Optional STATS_TOKEN: a token that can read private repositories, to refresh the language share.
+          # Without it, contributions and streaks still update and the last known languages are kept.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+        run: node scripts/build.mjs
+      - run: node scripts/check.mjs
+      - name: Commit if something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/github.json
+          git diff --cached --quiet || (git commit -m "Update profile cards" && git push)

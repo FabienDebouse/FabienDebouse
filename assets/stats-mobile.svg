@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="550" viewBox="0 0 480 550" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">895 contributions since 2018, current streak 2 days, longest streak 6 days. Languages: TypeScript 44.9%, Go 11.9%, Rust 8.3%, C++ 6.7%, Dart 6%, JavaScript 4.3%, CSS 4.2%, Java 2.4%</title>
+<style>.ring{animation:ring 1.6s ease-out backwards}.bar{animation:bar 1.2s ease-out backwards;transform-origin:24px 0}@keyframes ring{from{stroke-dashoffset:239}}@keyframes bar{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="550"><stop offset="0" stop-color="#67e8f9"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#f72585"/></linearGradient><clipPath id="bar"><rect x="24" y="406" width="432" height="10" rx="5"/></clipPath></defs>
+<rect x="1" y="1" width="478" height="548" rx="14" fill="#0b0a1e" stroke="#2d2763"/>
+<text x="80" y="88" font-size="30" fill="#ece9ff" font-weight="700" text-anchor="middle">895</text><text x="80" y="140" font-size="12" fill="#b79cff" text-anchor="middle">Total contributions</text><text x="80" y="162" font-size="11" fill="#9a93c7" text-anchor="middle">Since 2018</text>
+<path d="M160 40v126" stroke="#67e8f9" stroke-opacity=".55"/><path d="M320 40v126" stroke="#67e8f9" stroke-opacity=".55"/>
+<circle cx="240" cy="78" r="38" fill="none" stroke="#2d2763" stroke-width="5"/><circle class="ring" cx="240" cy="78" r="38" fill="none" stroke="url(#edge)" stroke-width="5" stroke-dasharray="238.8" transform="rotate(-90 240 78)"/><path d="M240 23c7 7 11 11 11 18a11 11 0 0 1-22 0c0-4 2-6 4-8 1 2 2 3 3 3 2-4 2-8 4-13z" fill="#f72585" stroke="#0b0a1e" stroke-width="5" paint-order="stroke"/><text x="240" y="88" font-size="28" fill="#ece9ff" font-weight="700" text-anchor="middle">2</text>
+<text x="240" y="140" font-size="12" fill="#ff9ad5" font-weight="700" text-anchor="middle">Current streak</text>
+<text x="240" y="162" font-size="11" fill="#9a93c7" text-anchor="middle">Dec 21 - Dec 22</text>
+<text x="400" y="88" font-size="30" fill="#ece9ff" font-weight="700" text-anchor="middle">6</text><text x="400" y="140" font-size="12" fill="#b79cff" text-anchor="middle">Longest streak</text><text x="400" y="162" font-size="11" fill="#9a93c7" text-anchor="middle">Oct 5 - Oct 10</text>
+<text x="24" y="216" font-size="14" fill="#67e8f9" font-weight="700">GITHUB.STATS</text>
+<text x="24" y="248" font-size="14" fill="#ece9ff">Contributions (12 months)</text><text x="456" y="248" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">818</text>
+<text x="24" y="275" font-size="14" fill="#ece9ff">Active days (12 months)</text><text x="456" y="275" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">111</text>
+<text x="24" y="302" font-size="14" fill="#ece9ff">Busiest day</text><text x="456" y="302" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">45</text>
+<text x="24" y="329" font-size="14" fill="#ece9ff">Repositories (incl. private)</text><text x="456" y="329" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">64</text>
+<text x="24" y="386" font-size="14" fill="#67e8f9" font-weight="700">MOST.USED.LANGUAGES</text>
+<g clip-path="url(#bar)"><g class="bar"><rect x="24" y="406" width="219.18" height="10" fill="#3f8fe0"/><rect x="242.68" y="406" width="58.46" height="10" fill="#00add8"/><rect x="300.64" y="406" width="40.92" height="10" fill="#dea584"/><rect x="341.06" y="406" width="33.13" height="10" fill="#f34b7d"/><rect x="373.69" y="406" width="29.72" height="10" fill="#00c4b3"/><rect x="402.91" y="406" width="21.44" height="10" fill="#f1e05a"/><rect x="423.86" y="406" width="20.96" height="10" fill="#663399"/><rect x="444.31" y="406" width="12.19" height="10" fill="#b07219"/></g></g>
+<circle cx="29" cy="439" r="5" fill="#3f8fe0"/><text x="42" y="444" font-size="13" fill="#ece9ff">TypeScript 44.9%</text>
+<circle cx="29" cy="464" r="5" fill="#00add8"/><text x="42" y="469" font-size="13" fill="#ece9ff">Go 11.9%</text>
+<circle cx="29" cy="489" r="5" fill="#dea584"/><text x="42" y="494" font-size="13" fill="#ece9ff">Rust 8.3%</text>
+<circle cx="29" cy="514" r="5" fill="#f34b7d"/><text x="42" y="519" font-size="13" fill="#ece9ff">C++ 6.7%</text>
+<circle cx="253" cy="439" r="5" fill="#00c4b3"/><text x="266" y="444" font-size="13" fill="#ece9ff">Dart 6.0%</text>
+<circle cx="253" cy="464" r="5" fill="#f1e05a"/><text x="266" y="469" font-size="13" fill="#ece9ff">JavaScript 4.3%</text>
+<circle cx="253" cy="489" r="5" fill="#663399"/><text x="266" y="494" font-size="13" fill="#ece9ff">CSS 4.2%</text>
+<circle cx="253" cy="514" r="5" fill="#b07219"/><text x="266" y="519" font-size="13" fill="#ece9ff">Java 2.4%</text>
+</svg>

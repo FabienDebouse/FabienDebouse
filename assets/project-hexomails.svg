@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="204" viewBox="0 0 480 204" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">Hexomails: Mail client with an AI that runs on your machine and encrypted transfer. Tauri, Rust, Local AI. Beta.</title>
+<style>.caret{animation:blink 1.1s steps(1) infinite}.live{animation:pulse 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x="1" y="1" width="478" height="202" rx="12" fill="#0b0a1e" stroke="#4a3fa0"/>
+<path d="M1 34H479" stroke="#2d2763"/>
+<text x="22" y="22" font-size="11.5" fill="#9a93c7">~/hexonest/hexomails</text>
+<text x="448" y="22" font-size="11.5" fill="#ece9ff" text-anchor="end">Beta</text>
+<circle class="live" cx="458" cy="18" r="4" fill="#febc2e"/>
+<g transform="translate(22 50)"><rect width="34" height="34" rx="8" fill="#2F8F5A"/><path d="M7 10.500h20v13.500H7zM7.500 11l9.500 7.500 9.500-7.500" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="68" y="74" font-size="19" fill="#ece9ff" font-weight="700">Hexomails</text>
+<rect class="caret" x="173.9" y="73" width="11" height="3" fill="#f72585"/>
+<text x="22" y="113" font-size="12.5" fill="#9a93c7">Mail client with an AI that runs</text><text x="22" y="130" font-size="12.5" fill="#9a93c7">on your machine and encrypted</text><text x="22" y="147" font-size="12.5" fill="#9a93c7">transfer.</text>
+<circle cx="285" cy="78" r="4" fill="#dea584"/><text x="294" y="82" font-size="11" fill="#ece9ff">Rust 59%</text><circle cx="285" cy="98" r="4" fill="#3f8fe0"/><text x="294" y="102" font-size="11" fill="#ece9ff">TypeScript 32%</text><circle cx="285" cy="118" r="4" fill="#f1e05a"/><text x="294" y="122" font-size="11" fill="#ece9ff">JavaScript 9%</text>
+<circle cx="430" cy="98" r="34" fill="none" stroke="#2d2763" stroke-width="10"/><g transform="rotate(-90 430 98)"><circle cx="430" cy="98" r="34" fill="none" stroke="#dea584" stroke-width="10" stroke-dasharray="126 213.6" stroke-dashoffset="0"/><circle cx="430" cy="98" r="34" fill="none" stroke="#3f8fe0" stroke-width="10" stroke-dasharray="68.4 213.6" stroke-dashoffset="-126"/><circle cx="430" cy="98" r="34" fill="none" stroke="#f1e05a" stroke-width="10" stroke-dasharray="19.2 213.6" stroke-dashoffset="-194.4"/></g><text x="430" y="103" font-size="14" fill="#ece9ff" font-weight="700" text-anchor="middle">59%</text>
+<rect x="22" y="166" width="51.1" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="47.5" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">Tauri</text><rect x="80.1" y="166" width="44.5" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="102.3" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">Rust</text><rect x="131.6" y="166" width="71" height="21" rx="10.5" fill="#7c3aed" fill-opacity=".28" stroke="#7c3aed"/><text x="167.1" y="180.5" font-size="11" fill="#ece9ff" text-anchor="middle">Local AI</text>
+</svg>

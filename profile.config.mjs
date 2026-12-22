@@ -1,0 +1,111 @@
+// Everything the profile says about you lives here. Edit, then run: node scripts/build.mjs
+export default {
+  login: "FabienDebouse",
+  name: "Fabien Fritsch",
+  prompt: "fabien@hexonest",
+
+  // Rows of the terminal. `null` adds a gap, a plain string adds a sub-heading.
+  info: [
+    ["Subject", "Fabien Fritsch"],
+    ["Role", "Full-stack developer"],
+    ["Origin", "Alsace, France"],
+    ["Company", "Hexonest, co-founder"],
+    ["Status", "Open to freelance work"],
+    ["Uptime", "Shipping since 2018"],
+    null,
+    ["Core.Lang", "Rust, TypeScript, Go, Java"],
+    ["Core.Frontend", "React, Vue, Tailwind, Vite"],
+    ["Core.Backend", "Axum, Node.js, Go"],
+    ["Core.Apps", "Tauri, Flutter, Swift"],
+    ["Core.Database", "PostgreSQL, Redis, MariaDB"],
+    ["Core.Infra", "Docker, Nginx, Cloudflare, OVH"],
+    null,
+    "Contact",
+    ["Grid.Mail", "fabien.fritsch.pro@gmail.com"],
+    ["Grid.Portfolio", "ffritsch.fr"],
+    ["Grid.Studio", "hexonest.fr"],
+    ["Grid.GitHub", "FabienDebouse"],
+  ],
+
+  // `languages`: measured on the source code, for projects whose repository is private.
+  // `repo`: public repository, languages and last update are then read live from GitHub.
+  projects: [
+    {
+      id: "mordica",
+      name: "Mordica",
+      path: "mordica.app",
+      url: "https://mordica.app",
+      status: "Live",
+      accent: "#1668C9",
+      description: "A fully encrypted fork of Discord. The server can read none of it.",
+      tags: ["Tauri", "Rust", "E2EE"],
+      languages: { Rust: 42, TypeScript: 35, Vue: 19 },
+    },
+    {
+      id: "sahbi",
+      name: "Sahbi.io",
+      path: "sahbi.io",
+      url: "https://sahbi.io",
+      status: "Live",
+      accent: "#0E6B45",
+      description: "Local services across Algeria: listings, search by wilaya, direct contact.",
+      tags: ["Flutter", "Rust", "Axum"],
+      languages: { Dart: 84, JavaScript: 10, Shell: 3 },
+    },
+    {
+      id: "hexonest",
+      name: "Hexonest",
+      path: "hexonest.fr",
+      url: "https://hexonest.fr",
+      status: "My company",
+      accent: "#12539B",
+      description: "Two-person studio in Alsace. Light software, no tracking, hosted in France.",
+      tags: ["Studio", "TypeScript", "Go"],
+      languages: { TypeScript: 69, Go: 22, Shell: 6 },
+    },
+    {
+      id: "hexomails",
+      name: "Hexomails",
+      path: "hexonest/hexomails",
+      url: "https://ffritsch.fr/#projets",
+      status: "Beta",
+      accent: "#2F8F5A",
+      description: "Mail client with an AI that runs on your machine and encrypted transfer.",
+      tags: ["Tauri", "Rust", "Local AI"],
+      languages: { Rust: 59, TypeScript: 32, JavaScript: 9 },
+    },
+    {
+      id: "hexotransfert",
+      name: "Hexotransfert",
+      path: "hexonest/hexotransfert",
+      url: "https://ffritsch.fr/#projets",
+      status: "Live",
+      accent: "#C97A1A",
+      description: "Encrypts a file or a whole folder. Without the private key, only noise.",
+      tags: ["Rust", "Post-quantum", "Argon2id"],
+      languages: { Vue: 55, Rust: 38, TypeScript: 3 },
+    },
+    {
+      id: "vps",
+      name: "vps",
+      path: "FabienDebouse/vps",
+      url: "https://github.com/FabienDebouse/vps",
+      repo: "vps",
+      status: "Open source",
+      accent: "#7C3AED",
+      description: "Hardens a Debian 12 VPS in one command: SSH keys, UFW, Fail2ban, Docker.",
+      tags: ["Bash", "Debian 12", "Docker"],
+    },
+  ],
+
+  links: [
+    { id: "portfolio", label: "PORTFOLIO", url: "https://ffritsch.fr" },
+    { id: "hexonest", label: "HEXONEST", url: "https://hexonest.fr" },
+    { id: "mordica", label: "MORDICA", url: "https://mordica.app" },
+    { id: "email", label: "EMAIL", url: "mailto:fabien.fritsch.pro@gmail.com" },
+  ],
+
+  // A single language above this size in one repository is vendored or generated code
+  // (e.g. decompiled game sources), not something you wrote: it is left out of the ranking.
+  maxLanguageBytesPerRepo: 5_000_000,
+};

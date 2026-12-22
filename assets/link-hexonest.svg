@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133" height="42" viewBox="0 0 133 42" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">HEXONEST</title>
+<style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x="1" y="1" width="131" height="40" rx="10" fill="#0b0a1e" stroke="#4a3fa0"/>
+<g transform="translate(10 6) scale(.88)"><path transform="translate(7.5 4.2) scale(.0742)" fill="#fff" d="M0 80l60 26v132l68 43v63L0 265zM128 0l128 80v190l-59-28V108l-69-42zM85 155h107l-21 34H64z"/></g>
+<text x="48" y="26" font-size="14" fill="#ece9ff" font-weight="700">HEXONEST</text>
+</svg>

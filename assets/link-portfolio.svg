@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142" height="42" viewBox="0 0 142 42" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title id="t">PORTFOLIO</title>
+<style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x="1" y="1" width="140" height="40" rx="10" fill="#0b0a1e" stroke="#4a3fa0"/>
+<g transform="translate(10 6) scale(.88)"><path d="M17 6a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM6 17h22M17 6c-7 7-7 15 0 22M17 6c7 7 7 15 0 22" fill="none" stroke="#fff" stroke-width="2.2"/></g>
+<text x="48" y="26" font-size="14" fill="#ece9ff" font-weight="700">PORTFOLIO</text>
+</svg>
