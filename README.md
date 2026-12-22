@@ -11,7 +11,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/stats-mobile.svg">
-    <img src="./assets/stats.svg" width="100%" alt="895 contributions, longest streak 6 days. Most used languages: TypeScript, Go, Rust, C++, Dart, JavaScript, CSS, Java">
+    <img src="./assets/stats.svg" width="100%" alt="896 contributions, longest streak 6 days. Most used languages: TypeScript, Go, Rust, C++, Dart, JavaScript, CSS, Java">
   </picture>
 </p>
 
