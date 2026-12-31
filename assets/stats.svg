@@ -11,8 +11,8 @@
 <text x="500" y="162" font-size="13" fill="#9a93c7" text-anchor="middle">No active streak</text>
 <text x="833.3" y="88" font-size="30" fill="#ece9ff" font-weight="700" text-anchor="middle">6</text><text x="833.3" y="140" font-size="14" fill="#b79cff" text-anchor="middle">Longest streak</text><text x="833.3" y="162" font-size="13" fill="#9a93c7" text-anchor="middle">Oct 5 - Oct 10</text>
 <text x="40" y="216" font-size="14" fill="#67e8f9" font-weight="700">GITHUB.STATS</text>
-<text x="40" y="248" font-size="14" fill="#ece9ff">Contributions (12 months)</text><text x="420" y="248" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">851</text>
-<text x="40" y="275" font-size="14" fill="#ece9ff">Active days (12 months)</text><text x="420" y="275" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">111</text>
+<text x="40" y="248" font-size="14" fill="#ece9ff">Contributions (12 months)</text><text x="420" y="248" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">849</text>
+<text x="40" y="275" font-size="14" fill="#ece9ff">Active days (12 months)</text><text x="420" y="275" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">110</text>
 <text x="40" y="302" font-size="14" fill="#ece9ff">Busiest day</text><text x="420" y="302" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">56</text>
 <text x="40" y="329" font-size="14" fill="#ece9ff">Repositories (incl. private)</text><text x="420" y="329" font-size="14" fill="#ff9ad5" font-weight="700" text-anchor="end">64</text>
 <text x="490" y="216" font-size="14" fill="#67e8f9" font-weight="700">MOST.USED.LANGUAGES</text>
