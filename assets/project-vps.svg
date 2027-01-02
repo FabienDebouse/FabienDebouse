@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="204" viewBox="0 0 480 204" role="img" aria-labelledby="t" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
-<title id="t">vps: Hardens a Debian 12 VPS in one command: SSH keys, UFW, Fail2ban, Docker. Bash, Debian 12, Docker. Open source · 1mo ago.</title>
+<title id="t">vps: Hardens a Debian 12 VPS in one command: SSH keys, UFW, Fail2ban, Docker. Bash, Debian 12, Docker. Open source · 2mo ago.</title>
 <style>.caret{animation:blink 1.1s steps(1) infinite}.live{animation:pulse 2.4s ease-in-out infinite}@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.35}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs></defs>
 <rect x="1" y="1" width="478" height="202" rx="12" fill="#0b0a1e" stroke="#4a3fa0"/>
 <path d="M1 34H479" stroke="#2d2763"/>
 <text x="22" y="22" font-size="11.5" fill="#9a93c7">~/FabienDebouse/vps</text>
-<text x="448" y="22" font-size="11.5" fill="#ece9ff" text-anchor="end">Open source · 1mo ago</text>
+<text x="448" y="22" font-size="11.5" fill="#ece9ff" text-anchor="end">Open source · 2mo ago</text>
 <circle class="live" cx="458" cy="18" r="4" fill="#4ade80"/>
 <g transform="translate(22 50)"><rect width="34" height="34" rx="8" fill="#7C3AED"/><path d="M9 11l6 6-6 6M18 24h7.500" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="68" y="74" font-size="19" fill="#ece9ff" font-weight="700">vps</text>
